@@ -40,7 +40,7 @@ class _FlutterFoodLogAppState extends State<FlutterFoodLogApp> {
 
       // การตั้งค่าธีมหลักของแอป
       theme: ThemeData(
-        useMaterial3: true, // เปิดใช้ Material 3 เพื่อความทันสมัย
+        useMaterial3: true, // เปิดใช้ Material 3 เพื่อความทันสมัยของ UI
         colorScheme: ColorScheme.fromSeed(
           seedColor: const Color(0xff4CAF50), // ใช้สีเขียวสุขภาพดีเป็นสีตั้งต้น
         ),
